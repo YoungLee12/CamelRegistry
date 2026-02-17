@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CamelRegistry.Tests/CamelRegistry.Tests.csproj" />
+  <Project Path="CamelRegistry/CamelRegistry.csproj" />
+</Solution>
